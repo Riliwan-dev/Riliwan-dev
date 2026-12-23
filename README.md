@@ -41,4 +41,3 @@ A full-stack nonprofit platform with secure Paystack donations, an animated impa
 Rello
 Rello
 Rello
-Rello
