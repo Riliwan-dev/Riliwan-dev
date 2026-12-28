@@ -39,5 +39,3 @@ A full-stack nonprofit platform with secure Paystack donations, an animated impa
 - GitHub: https://github.com/Riliwan-dev  
 - Portfolio: https://belloriliwan.vercel.app/
 Rello
-Rello
-Rello
